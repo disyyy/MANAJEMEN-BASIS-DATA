@@ -60,5 +60,4 @@ Proyek ini menyiapkan dua kontainer Docker untuk PostgreSQL dan PGAdmin4 sesuai 
 
 ---
 
-### 🕓 Deadline
-**Minggu ke-8 (maks. 26 Oktober 2025, 23:00 WIB)**
+
