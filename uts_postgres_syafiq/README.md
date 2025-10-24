@@ -1,5 +1,5 @@
 # UTS Manajemen Basis Data
-## Nurdiansyah Pratama – NIM Akhir: 139
+## Yan Syafiq Albari – NIM Akhir: 134
 
 ### 📦 Deskripsi
 Proyek ini menyiapkan dua kontainer Docker untuk PostgreSQL dan PGAdmin4 sesuai instruksi UTS.
@@ -10,8 +10,8 @@ Proyek ini menyiapkan dua kontainer Docker untuk PostgreSQL dan PGAdmin4 sesuai 
 
 1. Clone repository:
    ```bash
-   git clone https://github.com/username/uts_postgres_nurdiansyah.git
-   cd uts_postgres_nurdiansyah
+   git clone https://github.com/username/uts_postgres_syafiq.git
+   cd uts_postgres_syafiq
    ```
 
 2. Jalankan container:
@@ -25,19 +25,19 @@ Proyek ini menyiapkan dua kontainer Docker untuk PostgreSQL dan PGAdmin4 sesuai 
    ```
 
 4. Akses PGAdmin:
-   - URL: [http://localhost:44139](http://localhost:44139)
+   - URL: [http://localhost:44134](http://localhost:44134)
    - Email: `admin@kampus.ac.id`
    - Password: `admin123`
 
 5. Tambah Server di PGAdmin:
    - Name: `PostgresLocal`
-   - Host: `postgres_nurdiansyah`
+   - Host: `postgres_syafiq`
    - Username: `postgres`
    - Password: `ifunggul`
 
 6. Tes koneksi eksternal di DBeaver:
    - Host: `localhost`
-   - Port: `22139`
+   - Port: `22134`
    - Database: `postgres`
    - Username: `postgres`
    - Password: `ifunggul`
