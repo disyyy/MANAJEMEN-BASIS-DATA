@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  postgres_syafiq:
+    image: postgres:15
+    container_name: postgres_syafiq
+    restart: always
+    env_file:
+      - .env
+    ports:
+      - "22134:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - uts_network
+
+  pgadmin_syafiq:
+    image: dpage/pgadmin4:latest
+    container_name: pgadmin_syafiq
+    restart: always
+    env_file:
+      - .env
+    ports:
+      - "44134:80"
+    networks:
+      - uts_network
+    depends_on:
+      - postgres_syafiq
+
+networks:
+  uts_network:
+
+volumes:
+  postgres_data:
