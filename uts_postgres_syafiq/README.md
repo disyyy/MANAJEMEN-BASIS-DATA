@@ -10,8 +10,9 @@ Proyek ini menyiapkan dua kontainer Docker untuk PostgreSQL dan PGAdmin4 sesuai 
 
 1. Clone repository:
    ```bash
-   git clone https://github.com/username/uts_postgres_syafiq.git
-   cd uts_postgres_syafiq
+   git clone https://github.com/disyyy/MANAJEMEN-BASIS-DATA.git
+   cd MANAJEMEN-BASIS-DATA/uts_postgres_syafiq
+   cp .env.example .env
    ```
 
 2. Jalankan container:
